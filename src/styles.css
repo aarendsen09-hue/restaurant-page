@@ -1,0 +1,71 @@
+nav {
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+button {
+    height: 50px;
+    width: 300px;
+    border-radius: 30px;
+    background-color: lightpink;
+    border: 3px solid lightcoral;
+}
+
+ul {
+    list-style-type: none;
+}
+
+li {
+    margin: 15px;
+    font-size: 24px;
+}
+
+h1 {
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+h2 {
+    font-size: 30px;
+}
+
+.about-list h2 {
+    margin-block: 50px;
+}
+
+h3 {
+    font-weight: 100;
+    font-size: 24px;
+}
+
+#content {
+    margin: 50px;
+}
+
+.menu-item {
+    margin: 30px;
+    background-color: blanchedalmond;
+    border: 5px solid darksalmon;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.menu-item p {
+    margin-left: 30px;
+    font-size: 18px;
+}
+
+.top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.price {
+    font-size: 24px;
+    margin-inline: 3vw;
+}
